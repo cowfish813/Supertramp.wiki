@@ -17,6 +17,9 @@ named after spirit of Alexander Supertramp
 * index on username, unique:true
 * index on email, unique: true
 * index on session_token, unique: true
+has_many reviews
+has_many listings
+has_many bookings
 
 
 # Listing
@@ -36,6 +39,15 @@ named after spirit of Alexander Supertramp
 | capacity            | integer   | not null                   |
 | host_id             | integer   | not null, unique           |
 | lodging type        | string    | not null                   |
+| cancellation policy | string    | not null                   |
+| On arrival          | string    | not null                   |
+| Minimum_nights      | integer   | not null                   |
+listing belongs to user
+has_many amenities
+has_many activities
+has_many photos
+has_many reviews
+has_many bookings
 
 
 ### Amenities
@@ -51,25 +63,62 @@ named after spirit of Alexander Supertramp
 | lighting       | boolean   | not null         |
 | phone coverage | integer   | not null         |
 | bedding        | boolean   | not null         |
-| id             | integer   | not null, unique |
 | campfire       | boolean   | not null         |
-| ADA_access         | boolean   | not null    |
-| cooking            | boolean   | not null    |
-| laundry            | boolean   | not null    |
+| ADA_access     | boolean   | not null    |
+| cooking        | boolean   | not null    |
+| laundry        | boolean   | not null    |
+| listing_id     | integer   | not null    |
+| parking        | boolean   | not null    |
+amenities belongs_to listing
 
 
 ### Activities
 | Column name        | data-type | details     |
 |--------------------|-----------|-------------|
 | id                 | integer   | primary key |
-| light pollution    | boolean   | not null    |
+| star_gazing        | boolean   | not null    |
 | hiking             | boolean   | not null    |
-| rock climbing      | boolean   | not null    |
-| wild life watching | boolean   | not null    |
+| rock_climbing      | boolean   | not null    |
+| wild_life_watching | boolean   | not null    |
 | biking             | boolean   | not null    |
 | hunting            | boolean   | not null    |
 | backpacking        | boolean   | not null    |
 | surfing            | boolean   | not null    |
 | horseback riding   | boolean   | not null    |
-|                    |           |             |
+| listing_id         | integer   | not null    |
+| snow_sports        | boolean   |  not null   |
+activities belongs_to listing
 
+
+### Photos
+| column name | data type | details                |
+|-------------|-----------|------------------------|
+| id          | integer   |  not null, primary key |
+| url         | string    | not null               |
+| listing_id  | integer   | not null               |
+belongs_to listing
+
+### Reviews
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| author_id   | integer   | not null              |
+| listing_id  | integer   | not null              |
+| title       | string    | not null              |
+| body        | text      | not null              |
+| recommended | boolean   | not null              |
+belongs_to user
+belongs_to listing
+
+
+###Bookings
+| column name      | data type | details               |
+|------------------|-----------|-----------------------|
+| id               | integer   | not null, primary key |
+| listing_id       | integer   | not null, foreign key |
+| user_id          | integer   | not null, foreign key |
+| check_in         | datetime  | not null              |
+| check_out        | datetime  | not null              |
+| number_of_guests | integer   | not null              |
+belongs_to user
+belongs_to listing
