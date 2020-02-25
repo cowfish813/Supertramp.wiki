@@ -96,7 +96,7 @@ named after spirit of Alexander Supertramp
 | id          | integer   |  not null, primary key |
 | url         | string    | not null               |
 | listing_id  | integer   | not null               |
-belongs_to listing
+* belongs_to listing
 
 ### Reviews
 | column name | data type | details               |
