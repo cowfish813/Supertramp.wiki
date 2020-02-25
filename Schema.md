@@ -1,4 +1,4 @@
-Welcome to the Supertramp wiki!
+# Welcome to the Supertramp wiki!
 
 named after spirit of Alexander Supertramp
 
