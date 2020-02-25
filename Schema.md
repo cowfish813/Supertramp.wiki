@@ -69,6 +69,7 @@ named after spirit of Alexander Supertramp
 | laundry        | boolean   | not null    |
 | listing_id     | integer   | not null    |
 | parking        | boolean   | not null    |
+| foraging       | boolean   | not null         |
 * amenities belongs_to listing
 
 
