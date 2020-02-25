@@ -17,9 +17,9 @@ named after spirit of Alexander Supertramp
 * index on username, unique:true
 * index on email, unique: true
 * index on session_token, unique: true
-has_many reviews
-has_many listings
-has_many bookings
+* has_many reviews
+* has_many listings
+* has_many bookings
 
 
 # Listing
@@ -42,12 +42,12 @@ has_many bookings
 | cancellation policy | string    | not null                   |
 | On arrival          | string    | not null                   |
 | Minimum_nights      | integer   | not null                   |
-listing belongs to user
-has_many amenities
-has_many activities
-has_many photos
-has_many reviews
-has_many bookings
+* listing belongs to user
+* has_many amenities
+* has_many activities
+* has_many photos
+* has_many reviews
+* has_many bookings
 
 
 ### Amenities
@@ -69,7 +69,7 @@ has_many bookings
 | laundry        | boolean   | not null    |
 | listing_id     | integer   | not null    |
 | parking        | boolean   | not null    |
-amenities belongs_to listing
+* amenities belongs_to listing
 
 
 ### Activities
@@ -87,7 +87,7 @@ amenities belongs_to listing
 | horseback riding   | boolean   | not null    |
 | listing_id         | integer   | not null    |
 | snow_sports        | boolean   |  not null   |
-activities belongs_to listing
+* activities belongs_to listing
 
 
 ### Photos
@@ -107,8 +107,8 @@ belongs_to listing
 | title       | string    | not null              |
 | body        | text      | not null              |
 | recommended | boolean   | not null              |
-belongs_to user
-belongs_to listing
+* belongs_to user
+* belongs_to listing
 
 
 ###Bookings
@@ -120,5 +120,5 @@ belongs_to listing
 | check_in         | datetime  | not null              |
 | check_out        | datetime  | not null              |
 | number_of_guests | integer   | not null              |
-belongs_to user
-belongs_to listing
+* belongs_to user
+* belongs_to listing
