@@ -1,1 +1,4 @@
-[Schema](https://github.com/cowfish813/Supertramp/wiki/Schema)Welcome to the Supertramp wiki!
+Welcome to the Supertramp wiki!
+
+
+[Schema](https://github.com/cowfish813/Supertramp/wiki/Schema)
