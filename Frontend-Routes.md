@@ -12,20 +12,20 @@
 *     Search bar
 
 * /login
-*     SessionForm
+      * SessionForm
 * /sign up
-*     SessionForm
+      * SessionForm
 * /listings
-*     ListingsIndex
-*          ListingIndexItem
+      * ListingsIndex
+           * ListingIndexItem
 * /listings/:id
-*     ListingsShow
-*          photos
-*          comments
-*          reviews
-*          amenities/activities
+           * ListingsShow
+                    * photos
+                    * comments
+                    * reviews
+                    * amenities/activities
 * /listings/:id
 * /bookings
-*     bookings
+      * bookings
 * /users/:userId
-*     account
+      * account
