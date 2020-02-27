@@ -24,13 +24,13 @@
 5. Listings Search
 
     all can search a listing by location
-    Search Displays google map showing all location in the area
+    Search Displays google map showing all location in an area
 
 6. Reviews (2 Days)
 
     users can write reviews on listings after booking date
     users can update/delete the reviews they write
     all can read all reviews of a listing
-    (bonus) users can leave a rating
+    users can leave a rating
 
 7. Production Readme (1 Day)
