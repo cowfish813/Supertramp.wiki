@@ -1,13 +1,11 @@
 # Welcome to the Supertramp wiki!
 
-named after spirit of Alexander Supertramp
-
 **Users**
 | Column Name     | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not_null, primary key     |
-| username        | string    | not_null, indexed, unique |
-| email           | string    | not null, indexed, unique |
+| username        | string    | not_null, unique |
+| email           | string    | not null, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null                  |
 | first_name      | string    | not null                  |
@@ -22,14 +20,14 @@ named after spirit of Alexander Supertramp
 * has_many bookings
 
 
-# Listing
+# Listings
 | Column Name         | Data Type | Details                    |
 |---------------------|-----------|----------------------------|
 | id                  | integer   | not null, primary key      |
+| host_id             | integer   | not null, foreign key      |
 | name                | string    | not null                   |
 | description         | text      | not null                   |
-| ```host_id             | integer   | not null, unique           |
-| location coordinate | array     | not null, (x/y coordinate) |
+| location coordinate | array     | not null,                  |(x/y coordinate)
 | country             | string    | not null                   |
 | area                | string    | not null                   |
 | price               | integer   | not null                   |
@@ -52,7 +50,7 @@ named after spirit of Alexander Supertramp
 | Column Name    | Data Type | Details          |
 |----------------|-----------|------------------|
 | id             | integer   | not null, unique |
-| `listing_id     | integer   | not null    |
+| listing_id     | integer   | not null, foreign key    |
 | pets           | boolean   | not null         |
 | toilets        | boolean   | not null         |
 | showers        | boolean   | not null         |
@@ -74,7 +72,8 @@ named after spirit of Alexander Supertramp
 ### Activities
 | Column name        | data-type | details     |
 |--------------------|-----------|-------------|
-| id                 | integer   | primary key |
+| id                 | integer   | not null, primary key |
+| listing_id         | integer   | not null, foreign key    |
 | star_gazing        | boolean   | not null    |
 | hiking             | boolean   | not null    |
 | rock_climbing      | boolean   | not null    |
@@ -84,7 +83,6 @@ named after spirit of Alexander Supertramp
 | backpacking        | boolean   | not null    |
 | surfing            | boolean   | not null    |
 | horseback riding   | boolean   | not null    |
-| listing_id         | integer   | not null    |
 | snow_sports        | boolean   |  not null   |
 * activities belongs_to listing
 
@@ -93,7 +91,7 @@ named after spirit of Alexander Supertramp
 | column name | data type | details                |
 |-------------|-----------|------------------------|
 | id          | integer   |  not null, primary key |
-| listing_id  | integer   | not null               |
+| listing_id  | integer   | not null, foreign key               |
 | url         | string    | not null               |
 
 * belongs_to listing
@@ -102,8 +100,8 @@ named after spirit of Alexander Supertramp
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| author_id   | integer   | not null              |
-| listing_id  | integer   | not null              |
+| host_id     | integer   | not null, foreign key |
+| listing_id  | integer   | not null, foreign key |
 | title       | string    | not null              |
 | body        | text      | not null              |
 | recommended | boolean   | not null              |
@@ -121,7 +119,7 @@ named after spirit of Alexander Supertramp
 | check_in         | datetime  | not null              |
 | check_out        | datetime  | not null              |
 | number_of_guests | integer   | not null              |
-* 
+
 * belongs_to user
 * belongs_to host
 * belongs_to listing
