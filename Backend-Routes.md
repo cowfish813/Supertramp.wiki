@@ -1,6 +1,2 @@
-sessions controller
-
-users controller
-
-listings controller
-
+USERS
+* * Post/api/users
