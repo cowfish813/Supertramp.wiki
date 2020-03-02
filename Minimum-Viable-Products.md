@@ -3,7 +3,7 @@ ______________
 
 1. New Account Creation/Login/Demo (2 Days)
     
-** registration via email/username
+**  registration via email/username
 * login/logout functionality
 * demo user access
     
