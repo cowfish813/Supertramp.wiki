@@ -28,7 +28,7 @@ named after spirit of Alexander Supertramp
 | id                  | integer   | not null, primary key      |
 | name                | string    | not null                   |
 | description         | text      | not null                   |
-| host id             | integer   | not null                   |
+| host_id             | integer   | not null, unique           |
 | location coordinate | array     | not null, (x/y coordinate) |
 | country             | string    | not null                   |
 | area                | string    | not null                   |
@@ -37,8 +37,6 @@ named after spirit of Alexander Supertramp
 | check-in            | integer   | not null                   |
 | check-out           | integer   | not null                   |
 | capacity            | integer   | not null                   |
-| host_id             | integer   | not null, unique           |
-| lodging type        | string    | not null                   |
 | cancellation policy | string    | not null                   |
 | On arrival          | string    | not null                   |
 | Minimum_nights      | integer   | not null                   |
@@ -54,10 +52,11 @@ named after spirit of Alexander Supertramp
 | Column Name    | Data Type | Details          |
 |----------------|-----------|------------------|
 | id             | integer   | not null, unique |
+| `listing_id     | integer   | not null    |
 | pets           | boolean   | not null         |
 | toilets        | boolean   | not null         |
 | showers        | boolean   | not null         |
-| wi-fi          | boolean   | not null         |
+| wifi          | boolean   | not null         |
 | water          | boolean   | not null         |
 | electricity    | boolean   | not null         |
 | lighting       | boolean   | not null         |
@@ -67,7 +66,6 @@ named after spirit of Alexander Supertramp
 | ADA_access     | boolean   | not null    |
 | cooking        | boolean   | not null    |
 | laundry        | boolean   | not null    |
-| listing_id     | integer   | not null    |
 | parking        | boolean   | not null    |
 | foraging       | boolean   | not null         |
 * amenities belongs_to listing
@@ -95,8 +93,9 @@ named after spirit of Alexander Supertramp
 | column name | data type | details                |
 |-------------|-----------|------------------------|
 | id          | integer   |  not null, primary key |
-| url         | string    | not null               |
 | listing_id  | integer   | not null               |
+| url         | string    | not null               |
+
 * belongs_to listing
 
 ### Reviews
@@ -118,8 +117,11 @@ named after spirit of Alexander Supertramp
 | id               | integer   | not null, primary key |
 | listing_id       | integer   | not null, foreign key |
 | user_id          | integer   | not null, foreign key |
+| host_id          | integer   | not null, foreign key |
 | check_in         | datetime  | not null              |
 | check_out        | datetime  | not null              |
 | number_of_guests | integer   | not null              |
+* 
 * belongs_to user
+* belongs_to host
 * belongs_to listing
