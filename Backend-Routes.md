@@ -1,3 +1,6 @@
+# HTML
+* GET / StaticPagesController#root
+____________________
 SESSION
 * POST/api/session = logIn
 * DELETE/api/session = Log Out
