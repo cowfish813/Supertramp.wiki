@@ -20,13 +20,14 @@ LISTINGS
 * DELETE/api/listings/:id = delete listing
 
 REVIEWS
-* POST/api/reviews = create review
-* PATCH/api/reviews/:id = updates review
-* DELETE/api/reviews/:id = delete review
+* POST/api/listings/:listingsId/reviews = create review
+* PATCH/api/listings/:listingsId/reviews/:id = updates review
+* DELETE/api/listings/:listingsId/reviews/:id = delete review
 
 PHOTOS
-* POST/api/photos = create photos
-* DELETE/api/photos/:id = delete photos
+* POST/api/listings/:listingsId/photos = create photos
+* GET/api/listings/:listingsId/photos/:id
+* DELETE/api/listings/:listingsId/photos/:id = delete photos
 
 SEARCH
 * GET/maps.googleapis.com/maps/api/js?key=YOUR_API_KEY = googlemap api w/ locations marked
