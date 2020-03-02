@@ -20,8 +20,7 @@
 * has_many bookings
 
 
-# Listings
-| Column Name         | Data Type | Details                    |
+| Listings            | Data Type | Details                    |
 |---------------------|-----------|----------------------------|
 | id                  | integer   | not null, primary key      |
 | host_id             | integer   | not null, foreign key      |
@@ -46,8 +45,8 @@
 * has_many bookings
 
 
-### Amenities
-| Column Name    | Data Type | Details          |
+
+| Amenities      | Data Type | Details          |
 |----------------|-----------|------------------|
 | id             | integer   | not null, unique |
 | listing_id     | integer   | not null, foreign key    |
@@ -69,8 +68,7 @@
 * amenities belongs_to listing
 
 
-### Activities
-| Column name        | data-type | details     |
+| Activities         | data-type | details     |
 |--------------------|-----------|-------------|
 | id                 | integer   | not null, primary key |
 | listing_id         | integer   | not null, foreign key    |
@@ -87,8 +85,8 @@
 * activities belongs_to listing
 
 
-### Photos
-| column name | data type | details                |
+
+| Photos      | data type | details                |
 |-------------|-----------|------------------------|
 | id          | integer   |  not null, primary key |
 | listing_id  | integer   | not null, foreign key               |
@@ -96,8 +94,8 @@
 
 * belongs_to listing
 
-### Reviews
-| column name | data type | details               |
+
+| Reviews     | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | host_id     | integer   | not null, foreign key |
@@ -109,8 +107,8 @@
 * belongs_to listing
 
 
-###Bookings
-| column name      | data type | details               |
+
+| Bookings         | data type | details               |
 |------------------|-----------|-----------------------|
 | id               | integer   | not null, primary key |
 | listing_id       | integer   | not null, foreign key |
