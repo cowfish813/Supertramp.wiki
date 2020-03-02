@@ -28,7 +28,7 @@ named after spirit of Alexander Supertramp
 | id                  | integer   | not null, primary key      |
 | name                | string    | not null                   |
 | description         | text      | not null                   |
-| ``host_id             | integer   | not null, unique           |
+| ```host_id             | integer   | not null, unique           |
 | location coordinate | array     | not null, (x/y coordinate) |
 | country             | string    | not null                   |
 | area                | string    | not null                   |
