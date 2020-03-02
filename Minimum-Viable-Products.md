@@ -3,7 +3,7 @@ ______________
 
 1. New Account Creation/Login/Demo (2 Days)
     
-  *  registration via email/username
+* registration via email/username
 * login/logout functionality
 * demo user access
     
@@ -22,7 +22,7 @@ ______________
 * logged in user can make a booking
 * logged in user can view their bookings
 * logged in user can cancel their bookings
-* not logged in user will be asked to log in or demo on booking 
+``* not logged in user will be asked to log in or demo on booking 
 
 5. Listings Search
 
