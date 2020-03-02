@@ -26,17 +26,18 @@
 | host_id             | integer   | not null, foreign key      |
 | name                | string    | not null                   |
 | description         | text      | not null                   |
-| location coordinate | array     | not null,                  |(x/y coordinate)
+| location_coordinate | array     | not null,                  |(x/y coordinate)
 | country             | string    | not null                   |
 | area                | string    | not null                   |
 | price               | integer   | not null                   |
 | capacity            | integer   | not null                   |
-| check-in            | integer   | not null                   |
-| check-out           | integer   | not null                   |
+| checkin            | integer   | not null                   |
+| checkout           | integer   | not null                   |
 | capacity            | integer   | not null                   |
 | cancellation policy | string    | not null                   |
 | On arrival          | string    | not null                   |
 | Minimum_nights      | integer   | not null                   |
+* index on listings, host_id
 * listing belongs to user
 * has_many amenities
 * has_many activities
@@ -57,7 +58,6 @@
 | water          | boolean   | not null         |
 | electricity    | boolean   | not null         |
 | lighting       | boolean   | not null         |
-| phone coverage | integer   | not null         |
 | bedding        | boolean   | not null         |
 | campfire       | boolean   | not null         |
 | ADA_access     | boolean   | not null    |
@@ -65,6 +65,7 @@
 | laundry        | boolean   | not null    |
 | parking        | boolean   | not null    |
 | foraging       | boolean   | not null         |
+* index on amenities, :listing_id
 * amenities belongs_to listing
 
 
@@ -80,8 +81,9 @@
 | hunting            | boolean   | not null    |
 | backpacking        | boolean   | not null    |
 | surfing            | boolean   | not null    |
-| horseback riding   | boolean   | not null    |
+| horseback_riding   | boolean   | not null    |
 | snow_sports        | boolean   |  not null   |
+* index on activities, :listing_id
 * activities belongs_to listing
 
 
@@ -91,18 +93,19 @@
 | id          | integer   |  not null, primary key |
 | listing_id  | integer   | not null, foreign key               |
 | url         | string    | not null               |
-
+* add_index :photos, :listing_id
 * belongs_to listing
 
 
 | Reviews     | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| host_id     | integer   | not null, foreign key |
+| user_id     | integer   | not null, foreign key |
 | listing_id  | integer   | not null, foreign key |
 | title       | string    | not null              |
 | body        | text      | not null              |
 | recommended | boolean   | not null              |
+* index on reviews, user_id, listing_id
 * belongs_to user
 * belongs_to listing
 
@@ -117,7 +120,7 @@
 | check_in         | datetime  | not null              |
 | check_out        | datetime  | not null              |
 | number_of_guests | integer   | not null              |
-
+* index on bookings, listing_id, user_id, host_id
 * belongs_to user
 * belongs_to host
 * belongs_to listing
