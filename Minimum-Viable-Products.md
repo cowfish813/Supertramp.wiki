@@ -3,9 +3,9 @@ ______________
 
 1. New Account Creation/Login/Demo (2 Days)
     
-* registration via email/username
-* login/logout functionality
-* demo user access
+      * registration via email/username
+      * login/logout functionality
+      * demo user access
     
 
 2. Hosting on Heroku (1 Days)
