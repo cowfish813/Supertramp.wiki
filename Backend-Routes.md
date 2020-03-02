@@ -1,2 +1,2 @@
 USERS
-* * Post/api/users
+* Post/api/users
