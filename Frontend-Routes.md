@@ -15,7 +15,7 @@ Following components will be rendered in the Components section
     * `SessionForm`
 * /listings
     * `ListingsIndex`
-        *ListingsIndexItem
+        * ListingsIndexItem
 
 
 * /listings/:id
