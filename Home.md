@@ -1,4 +1,8 @@
 Welcome to the Supertramp wiki!
+a clone of HipCamp
+___________
+
+# SuperTramp Design Documents
 
 * [MVPs](https://github.com/cowfish813/Supertramp/wiki/Minimum-Viable-Products)
 * [Schema](https://github.com/cowfish813/Supertramp/wiki/Schema)
