@@ -1,31 +1,26 @@
 ### Frontend Routes
 
 * Root
-     * App
-           * NavBar
-           * Body
-           * Footer
+  * App
+       * NavBar
+            * Components
+       * Footer
+
+_________
+Following components will be rendered in the Components section
+* /home page
+*  /login
+    * `SessionForm`
+*  /sign up
+    * `SessionForm`
+* /listings
+    * `ListingsIndex`
+        *ListingsIndexItem
 
 
-
-* * /
-* *     Search bar
-
-* * /login
-*       * SessionForm
-* * /sign up
-*       * SessionForm
-* * /listings
-*       * ListingsIndex
-*            * ListingIndexItem
-* * /listings/:id
-*            * ListingsShow
-*                     * photos
-*                     * comments
-*                     * reviews
-*                     * amenities/activities
-* * /listings/:id
-* * /bookings
-*       * bookings
-* * /users/:userId
-*       * account
+* /listings/:id
+    * ListingsShow
+        * `Photos`
+        * `Reviews`
+* listings/:listingsId/bookings/ 
+* /users/:userId
