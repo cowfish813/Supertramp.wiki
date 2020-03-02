@@ -1,7 +1,7 @@
 # Welcome to the Supertramp wiki!
 
-**Users**
-| Column Name     | Data Type | Details                   |
+
+| Users           | Data Type | Details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not_null, primary key     |
 | username        | string    | not_null, unique |
