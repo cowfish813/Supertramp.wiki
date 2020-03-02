@@ -10,7 +10,6 @@ SESSION
 
 USERS
 * Post/api/users
-*//nested create for new listings/remove?
 
 LISTINGS
 * POST/api/listings = create listing
@@ -18,6 +17,13 @@ LISTINGS
 * GET/api/listings/:id = show listing
 * PATCH/api/listings/:id = updates listing
 * DELETE/api/listings/:id = delete listing
+
+BOOKINGS
+* POST/api/listings/:listingsId/bookings = creates booking
+* DELETE/api/listings/:listingsId/bookings/:id = deletes booking
+* GET/api/listings/:listingsId/bookings/:id = shows 1 booking
+* PATCH/api/listings/:listingsId/bookings/:id = updates booking
+
 
 REVIEWS
 * POST/api/listings/:listingsId/reviews = create review
