@@ -6,7 +6,7 @@ ___________
 
 # SuperTramp Design Documents
 
-* [MVPs](https://github.com/cowfish813/Supertramp/wiki/Minimum-Viable-Products)
+* [MVP List](https://github.com/cowfish813/Supertramp/wiki/Minimum-Viable-Products)
 * [Schema](https://github.com/cowfish813/Supertramp/wiki/Schema)
 * [State Shape Sample](https://github.com/cowfish813/Supertramp/wiki/State-Shape)
 * [Frontend Routes](https://github.com/cowfish813/Supertramp/wiki/Frontend-Routes)
