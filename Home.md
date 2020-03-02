@@ -1,5 +1,6 @@
 Welcome to the Supertramp wiki!
-_
+
+
 a clone of HipCamp
 ___________
 
