@@ -1,7 +1,7 @@
 Welcome to the Supertramp wiki!
 
 
-a clone of HipCamp
+A clone of HipCamp
 ___________
 
 # SuperTramp Design Documents
