@@ -19,21 +19,21 @@ LISTINGS
 * DELETE/api/listings/:id = delete listing
 
 BOOKINGS
-* POST/api/listings/:listingsId/bookings = creates booking
-* DELETE/api/listings/:listingsId/bookings/:id = deletes booking
-* GET/api/listings/:listingsId/bookings/:id = shows 1 booking
-* PATCH/api/listings/:listingsId/bookings/:id = updates booking
+* POST/api/listings/:listings_id/bookings = creates booking
+* DELETE/api/listings/:listings_id/bookings/:id = deletes booking
+* GET/api/listings/:listings_id/bookings/:id = shows 1 booking
+* PATCH/api/listings/:listings_id/bookings/:id = updates booking
 
 
 REVIEWS
-* POST/api/listings/:listingsId/reviews = create review
-* PATCH/api/listings/:listingsId/reviews/:id = updates review
-* DELETE/api/listings/:listingsId/reviews/:id = delete review
+* POST/api/listings/:listings_id/reviews = create review
+* PATCH/api/listings/:listings_id/reviews/:id = updates review
+* DELETE/api/listings/:listings_id/reviews/:id = delete review
 
 PHOTOS
-* POST/api/listings/:listingsId/photos = create photos
-* GET/api/listings/:listingsId/photos/:id
-* DELETE/api/listings/:listingsId/photos/:id = delete photos
+* POST/api/listings/:listings_id/photos = create photos
+* GET/api/listings/:listings_id/photos/:id
+* DELETE/api/listings/:listings_id/photos/:id = delete photos
 
 SEARCH
 * GET/maps.googleapis.com/maps/api/js?key=YOUR_API_KEY = googlemap api w/ locations marked
