@@ -19,7 +19,7 @@ Following components will be rendered in the Components section
 
 
 * /listings/:id
-    * ListingsShow
+    * `ListingsShow`
         * `Photos`
         * `Reviews`
 * listings/:listingsId/bookings/ 
