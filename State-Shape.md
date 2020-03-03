@@ -8,7 +8,7 @@
                 email: 'goku@kamehouse.com',
                 first_name: 'Goku',
                 last_name: 'Son'
-            }
+            },
             2: {
                 id: 2,
                 username: 'Superman',
@@ -16,7 +16,7 @@
                 first_name: 'Clark',
                 last_name: 'Kent'               
             }
-        }
+        },
         listings: {
             1: {
                 id: 1,
@@ -35,7 +35,7 @@
                 on_arrival: 'check in with Captain Ginyu at ph# 911',
                 minimum_nights: 1
 
-            }
+            },
             2: {
                 id: 2,
                 name: 'Fortress of Solitude',
@@ -54,7 +54,7 @@
                 minimum_nights: 3
 
             }
-        }
+        },
 
         amenities: {
             1: {
@@ -75,7 +75,7 @@
                 listing_id: 1,
                 parking: true,
                 foraging: true
-            }
+            },
             2: {
                 id: 2,
                 pets: false,
@@ -95,7 +95,7 @@
                 parking: true,
                 foraging: true
             }
-        }
+        },
 
         Activities: {
             1: {
@@ -112,7 +112,7 @@
                 listing_id: 1,
                 snow_sports: false
 
-            }
+            },
             2: {
                 id: 2,
                 star_gazing: true,
@@ -128,7 +128,7 @@
                 snow_sports: false
 
             }
-        }
+        },
 
         photos: {
             1: {
@@ -139,7 +139,7 @@
                 id: 2,
                 listing_id: 2
             }
-        }
+        },
 
         reviews: {
             1: {
@@ -158,7 +158,7 @@
                 body: 'nobody for miles',
                 recommended: true
             }
-        }
+        },
 
         bookings: {
             1: {
@@ -177,6 +177,18 @@
                 checkout: 3 / 30 / 20,
                 number_of_guests: 1
             }
+        },
+        session: {
+            currentUserId: 1
+        },
+
+        errors: {
+            login: ["Incorrect username/password combination"],
+            listingForm: ["Listing description cannot be blank"]
+        },
+        
+        ui: {
+            loading: true/false
         }
 
     }
