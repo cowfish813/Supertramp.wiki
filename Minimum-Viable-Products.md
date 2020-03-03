@@ -1,3 +1,5 @@
+a clone of HipCamp
+
 ## MVP List
 ______________
 
