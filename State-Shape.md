@@ -6,15 +6,15 @@
                 id: 1,
                 username: 'nimbus',
                 email: 'goku@kamehouse.com',
-                first_name: 'Goku',
-                last_name: 'Son'
+                firstName: 'Goku',
+                lastName: 'Son'
             },
             2: {
                 id: 2,
                 username: 'Superman',
                 email: 'clark@dailyplanet.net',
-                first_name: 'Clark',
-                last_name: 'Kent'               
+                firstName: 'Clark',
+                lastName: 'Kent'               
             }
         },
         listings: {
@@ -23,7 +23,7 @@
                 name: 'Captain Ginyus Space Capsule',
                 description: 'capsule pod',
                 host_id: 1,
-                location_coordinate: [100, 200],
+                locationCoordinate: [100, 200],
                 country: 'New Zealand',
                 area: 'Queenstown',
                 price: '$350',
@@ -40,8 +40,8 @@
                 id: 2,
                 name: 'Fortress of Solitude',
                 description: 'ice castle',
-                host_id: 2,
-                location_coordinate: [100, 200],
+                hostId: 2,
+                locationCoordinate: [100, 200],
                 country: 'North Pole',
                 area: 'north...',
                 price: '$3500',
@@ -50,8 +50,8 @@
                 checkout: 3/30/20,
                 lodging_type: 'castle',
                 cancellation_policy: 'strict',
-                on_arrival: 'key under doormat',
-                minimum_nights: 3
+                onArrival: 'key under doormat',
+                minimumNights: 3
 
             }
         },
@@ -62,17 +62,16 @@
                 pets: false,
                 toilets: false,
                 showers: false,
-                wi-fi: false,
+                wifi: false,
                 water: false,
                 electricity: true,
                 lighting: true,
-                phone_coverage: false,
                 bedding: true,
                 campfire: false,
-                ADA_access: true,
+                adaAccess: true,
                 cooking: false,
                 laundry: false,
-                listing_id: 1,
+                listingId: 1,
                 parking: true,
                 foraging: true
             },
@@ -81,14 +80,13 @@
                 pets: false,
                 toilets: false,
                 showers: false,
-                wi-fi: false,
+                wifi: false,
                 water: false,
                 electricity: true,
                 lighting: true,
-                phone_coverage: false,
                 bedding: true,
                 campfire: false,
-                ADA_access: true,
+                adaAccess: true,
                 cooking: false,
                 laundry: false,
                 listing_id: 2,
@@ -100,32 +98,32 @@
         Activities: {
             1: {
                 id: 1,
-                star_gazing: true,
+                starGazing: true,
                 hiking: true,
-                rock_climbing: true,
-                wild_life_watching: true,
+                rockClimbing: true,
+                wildLife_watching: true,
                 biking: true,
                 hunting: true,
                 backpacking: true,
                 surfing: false,
                 horseback_riding: false,
-                listing_id: 1,
-                snow_sports: false
+                listingId: 1,
+                snowSports: false
 
             },
             2: {
                 id: 2,
-                star_gazing: true,
+                starGazing: true,
                 hiking: true,
-                rock_climbing: false,
-                wild_life_watching: true,
+                rockClimbing: false,
+                wildLife_watching: true,
                 biking: true,
                 hunting: false,
                 backpacking: true,
                 surfing: false,
                 horseback_riding: false,
-                listing_id: 2,
-                snow_sports: false
+                listingId: 2,
+                snowSports: false
 
             }
         },
@@ -133,27 +131,27 @@
         photos: {
             1: {
                 id: 1,
-                listing_id: 1
+                listingId: 1
             }
             2: {
                 id: 2,
-                listing_id: 2
+                listingId: 2
             }
         },
 
         reviews: {
             1: {
                 id: 1,
-                author_id: 1,
-                listing_id: 1,
+                authorId: 1,
+                listingId: 1,
                 title: 'doesn''t fly anymore',
                 body: 'no food',
                 recommended: false
             }
             2: {
                 id: 2,
-                author_id: 2,
-                listing_id: 2,
+                authorId: 2,
+                listingId: 2,
                 title: 'ultimate solitude',
                 body: 'nobody for miles',
                 recommended: true
@@ -163,19 +161,19 @@
         bookings: {
             1: {
                 id: 1,
-                listing_id: 1,
-                user_id: 1,
+                listingId: 1,
+                userId: 1,
                 checkin: 2 / 25 / 20,
                 checkout: 2 / 27 / 20,
-                number_of_guests: 1
+                numberOfGuests: 1
             }
             2: {
                 id: 2,
-                listing_id: 2,
-                user_id: 2,
+                listingId: 2,
+                userId: 2,
                 checkin: 3 / 25 / 20,
                 checkout: 3 / 30 / 20,
-                number_of_guests: 1
+                numberOfGuests: 1
             }
         },
         session: {
