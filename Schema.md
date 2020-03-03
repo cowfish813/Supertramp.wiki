@@ -1,7 +1,7 @@
 # Welcome to the Supertramp wiki!
 
-
-| Users           | Data Type | Details                   |
+# `users`
+| column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not_null, primary key     |
 | username        | string    | not_null, unique |
@@ -19,8 +19,8 @@
 * has_many listings
 * has_many bookings
 
-
-| Listings            | Data Type | Details                    |
+# `listings`
+| column name         | data Type | details                    |
 |---------------------|-----------|----------------------------|
 | id                  | integer   | not null, primary key      |
 | host_id             | integer   | not null, foreign key      |
@@ -35,8 +35,8 @@
 | checkout           | integer   | not null                   |
 | capacity            | integer   | not null                   |
 | cancellation policy | string    | not null                   |
-| On arrival          | string    | not null                   |
-| Minimum_nights      | integer   | not null                   |
+| on_arrival          | string    | not null                   |
+| minimum_nights      | integer   | not null                   |
 * index on listings, host_id
 * listing belongs to user
 * has_many amenities
@@ -46,8 +46,8 @@
 * has_many bookings
 
 
-
-| Amenities      | Data Type | Details          |
+# `amenities`
+| column name    | data type | details          |
 |----------------|-----------|------------------|
 | id             | integer   | not null, unique |
 | listing_id     | integer   | not null, foreign key    |
@@ -60,7 +60,7 @@
 | lighting       | boolean   | not null         |
 | bedding        | boolean   | not null         |
 | campfire       | boolean   | not null         |
-| ADA_access     | boolean   | not null    |
+| ada_access     | boolean   | not null    |
 | cooking        | boolean   | not null    |
 | laundry        | boolean   | not null    |
 | parking        | boolean   | not null    |
@@ -68,8 +68,8 @@
 * index on amenities, :listing_id
 * amenities belongs_to listing
 
-
-| Activities         | data-type | details     |
+# `activities`
+| column name        | data type | details     |
 |--------------------|-----------|-------------|
 | id                 | integer   | not null, primary key |
 | listing_id         | integer   | not null, foreign key    |
@@ -87,8 +87,8 @@
 * activities belongs_to listing
 
 
-
-| Photos      | data type | details                |
+# photos
+| column name | data type | details                |
 |-------------|-----------|------------------------|
 | id          | integer   |  not null, primary key |
 | listing_id  | integer   | not null, foreign key               |
@@ -96,8 +96,8 @@
 * add_index :photos, :listing_id
 * belongs_to listing
 
-
-| Reviews     | data type | details               |
+# reviews
+| column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, foreign key |
@@ -110,8 +110,8 @@
 * belongs_to listing
 
 
-
-| Bookings         | data type | details               |
+# bookings
+| column name      | data type | details               |
 |------------------|-----------|-----------------------|
 | id               | integer   | not null, primary key |
 | listing_id       | integer   | not null, foreign key |
