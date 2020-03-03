@@ -26,7 +26,8 @@
 | host_id             | integer   | not null, foreign key      |
 | name                | string    | not null                   |
 | description         | text      | not null                   |
-| location_coordinate | array     | not null,                  |(x/y coordinate)
+| lat                 | float     | not null,                  |
+| lng                 | float     | not null,                  |
 | country             | string    | not null                   |
 | area                | string    | not null                   |
 | price               | integer   | not null                   |
