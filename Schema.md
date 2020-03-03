@@ -34,7 +34,7 @@
 | capacity            | integer   | not null                   |
 | checkin            | datetime  | not null                   |
 | checkout           | datetime  | not null                   |
-| cancellation policy | string    | not null                   |
+| cancellation_policy | string    | not null                   |
 | on_arrival          | string    | not null                   |
 | minimum_nights      | integer   | not null                   |
 * index on listings, host_id
