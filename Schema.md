@@ -32,9 +32,8 @@
 | area                | string    | not null                   |
 | price               | integer   | not null                   |
 | capacity            | integer   | not null                   |
-| checkin            | integer   | not null                   |
-| checkout           | integer   | not null                   |
-| capacity            | integer   | not null                   |
+| checkin            | datetime  | not null                   |
+| checkout           | datetime  | not null                   |
 | cancellation policy | string    | not null                   |
 | on_arrival          | string    | not null                   |
 | minimum_nights      | integer   | not null                   |
